@@ -1,5 +1,5 @@
 <script setup>
-import PulseLoader from 'vue-spinner/src/PulseLoader.vue';
+// import PulseLoader from 'vue-spinner/src/PulseLoader.vue';
 import BackButton from '@/components/BackButton.vue';
 import { reactive, onMounted } from 'vue';
 import { useRoute, RouterLink, useRouter } from 'vue-router';
@@ -125,6 +125,6 @@ onMounted(async () => {
   </section>
 
   <div v-else class="text-center text-gray-500 py-6">
-    <PulseLoader />
+    <!-- <PulseLoader /> -->
   </div>
 </template>

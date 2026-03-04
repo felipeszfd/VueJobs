@@ -2,7 +2,7 @@
 import { RouterLink } from 'vue-router';
 import JobListing from './JobListing.vue';
 import { reactive, defineProps, onMounted } from 'vue';
-import PulseLoader from 'vue-spinner/src/PulseLoader.vue';
+// import PulseLoader from 'vue-spinner/src/PulseLoader.vue';
 import axios from 'axios';
 
 defineProps({
@@ -38,7 +38,7 @@ onMounted(async () => {
       </h2>
       <!-- Show loading spinner while loading is true -->
       <div v-if="state.isLoading" class="text-center text-gray-500 py-6">
-        <PulseLoader />
+        <!-- <PulseLoader /> -->
       </div>
 
       <!-- Shoe job listing when done loading -->
